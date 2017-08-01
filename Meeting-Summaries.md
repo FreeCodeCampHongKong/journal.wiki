@@ -1,5 +1,3 @@
-# FreeCodeCamp Hong Kong - Meeting Summaries
-
 We keep a record of each meeting that we've had, so that you can stay in the loop even if you miss them!
 
 ## Additional Information
