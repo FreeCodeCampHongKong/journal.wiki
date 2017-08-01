@@ -2,9 +2,9 @@ We keep a record of each meeting that we've had, so that you can stay in the loo
 
 ## Additional Information
 
-#### How do I contribute?
+#### [[How do I contribute?]]
 If you want to add entries, or maybe you've written about it somewhere else, such as on [Medium](https://medium.com/), read this.
 
 ## Logs
-#### 2017-07-31
+#### [[2017-07-31]]
 
