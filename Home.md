@@ -15,3 +15,5 @@ If you want to add entries, or maybe you've written about it somewhere else, suc
 [[2017-07-31]]
 
 [[2017-08-19]]
+
+[[2017-08-27]]
