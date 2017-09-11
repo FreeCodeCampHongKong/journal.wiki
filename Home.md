@@ -17,3 +17,5 @@ If you want to add entries, or maybe you've written about it somewhere else, suc
 [[2017-08-19]]
 
 [[2017-08-27]]
+
+[2017-09-10](https://medium.com/@gregory.lt.wong/freecodecamp-hong-kong-meet-up-recap-programming-101-79805c4611eb)
